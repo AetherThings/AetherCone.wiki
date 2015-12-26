@@ -1,6 +1,6 @@
-# Aether Cone
+Welcome to Aether Cone User Wiki.
 
-## To update your Cone's firmware manually, perform the following steps
+### To update your Cone's firmware manually, perform the following steps
 
 1. Press and hold volume -
 2. Press and release play/pause three times
@@ -15,13 +15,13 @@
 
 After completing these steps, to verify that you have the last firmware version, perform steps 1-5, and make sure Version says "FRM000104.03.01.0013".
 
-## Bluetooth Pairing mode
+### Bluetooth Pairing mode
 
 1. Press and hold volume +
 2. Press and release play/pause three times
 3. On your computer/tablet/phone begin Bluetooth Scan / Pair mode according to its instructions.
 
-## WiFi setup or Rename Device
+### WiFi setup or Rename Device
 
 1. Press and hold volume -
 2. Press and release play/pause three times
@@ -32,16 +32,16 @@ After completing these steps, to verify that you have the last firmware version,
 7. Choose a Device Name. This will be used for AirPlay and Spotify Connect.
 8. Click 'SUBMIT'
 
-## To use AirPlay Mode
+### To use AirPlay Mode
 
 1. Perform the steps under 'WiFi Setup'
 2. Select the device on your phone/tablet/computer as the output speaker. 
 
-## Physical Controls
+### Physical Controls
 
 When music is playing via Spotify Connect, Bluetooth or AirPlay, a dial turn will go next or back depending on the direction of the turn. The center button acts as play/pause.
 
-## Hard Reboot
+### Hard Reboot
 
 Use the following hard reboot procedure if turning the power switch off and then on again doesn't resolve your issue. The hard reboot procedure does not wipe any settings.
 
@@ -50,7 +50,7 @@ Use the following hard reboot procedure if turning the power switch off and then
 3. Pres and hold both Vol - and Vol + buttons for ~10 seconds until the lights flash red or white. Let go of the buttons.
 4. Your Cone will now reboot
 
-## Factory Data Reset
+### Factory Data Reset
 
 Use the following factory data reset procedure to remove all saved settings on the Cone. This includes WiFi and Bluetooth settings.
 
