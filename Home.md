@@ -28,7 +28,7 @@ After completing these steps, to verify that you have the last firmware version,
 3. On your computer/tablet/phone connect to a WiFi network that starts with 'Aether Cone'
 4. Once connected, open a web browser and enter the following URL http://192.168.226.1
 5. Click 'Configure This Cone' button if the button appears.
-6. Select your WiFi network from the selectio and enter your WiFi password if needed.
+6. Select your WiFi network from the selection and enter your WiFi password if needed.
 7. Choose a Device Name. This will be used for AirPlay and Spotify Connect.
 8. Click 'SUBMIT'
 
