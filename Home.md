@@ -3,7 +3,7 @@ Welcome to Aether Cone User Wiki.
 ### To update your Cone's firmware manually, perform the following steps
 
 1. Press and hold volume -
-2. Press and release play/pause three times
+2. Press and release play/pause three times. The lights should flash ( ) white.
 3. On your computer/tablet/phone connect to a WiFi network that starts with 'Aether Cone'
 4. Once connected, open a web browser and enter the following URL http://192.168.226.1
 5. Click 'About This Cone' button
@@ -18,7 +18,7 @@ After completing these steps, to verify that you have the last firmware version,
 ### Bluetooth Pairing mode
 
 1. Press and hold volume +
-2. Press and release play/pause three times
+2. Press and release play/pause three times and the lights should flash ( ) blue
 3. On your computer/tablet/phone begin Bluetooth Scan / Pair mode according to its instructions.
 
 ### WiFi setup or Rename Device
