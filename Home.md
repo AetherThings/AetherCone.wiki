@@ -2,6 +2,7 @@ Welcome to Aether Cone User Wiki.
 
 ### To update your Cone's firmware manually, perform the following steps
 
+Download and save the firmware file found here: [FRM000104.03.01.0013.morse](https://github.com/AetherThings/AetherCone/raw/master/FRM000104.03.01.0013.morse)
 1. Press and hold volume -
 2. Press and release play/pause three times. The lights should flash ( ) white.
 3. On your computer/tablet/phone connect to a WiFi network that starts with 'Aether Cone'
