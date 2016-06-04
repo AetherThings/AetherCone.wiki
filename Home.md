@@ -1,4 +1,8 @@
-Welcome to Aether Cone User Wiki.
+Aether discontinued operations and is no longer in a position to keep everything up and running. In addition, the Rdio service has also shutdown which impacts the Cone’s functionality. For these reasons, Aether’s servers have shut down, eliminating most functionality of the Cone, including voice commands, Rdio streaming music and song recommendation. 
+
+To mitigate these issues, the Aether Team developed a final software update that will change the device so that it will be able to continue to operate as a standalone Bluetooth / Airplay speaker. This electronic update adds Spotify Connect functionality. Spotify Connect is a feature available to Spotify Premium subscribers for playing music natively on their Cones. You can find full details at [https://www.spotify.com/connect](https://www.spotify.com/connect) - but Spotify's service does not support voice requests, Internet Radio, Podcasts or multi-Cone linking, so these functions will no longer be available once your Cone updates. Since Spotify Connect is controlled exclusively through the Spotify App, the Aether Mobile App has been removed and will no longer function. The Spotify App provides all the same remote control features as the Cone app when using Spotify Connect. 
+
+This update was deployed on December 12, 2015. If your Cone did not receive this update, please follow the instructions below to manually apply it. Once updated, voice commands, Rdio streaming music, song recommendation and other functionality will no longer work.
 
 ### To update your Cone's firmware manually, perform the following steps
 
